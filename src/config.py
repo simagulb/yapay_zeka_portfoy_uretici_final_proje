@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-APP_TITLE = "AI Portföy Sitesi Üretici & Kariyer Hedef Analizörü"
+APP_TITLE = "AI Kariyer Koçu & Portföy Analizörü"
 APP_ICON = "🚀"
 MODEL_NAME = "gemini-3.5-flash-lite"
 
